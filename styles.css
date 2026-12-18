@@ -1109,6 +1109,37 @@ code {
   width: 100%;
 }
 
+.gift-final {
+  margin: 56px auto 0;
+  max-width: 760px;
+  padding-top: 34px;
+  border-top: 1px solid rgba(240, 138, 184, 0.35);
+}
+
+.gift-final-label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 18px;
+}
+
+.gift-final-text {
+  font-size: clamp(1.1rem, 2.4vw, 1.45rem);
+  line-height: 1.9;
+  color: #F0E6EB;
+  margin: 0 0 18px;
+}
+
+.gift-final-line {
+  font-size: 1rem;
+  font-style: italic;
+  line-height: 1.8;
+  color: var(--ink-muted);
+  margin: 0;
+}
+
 @media (max-width: 600px) {
   .audio-grid {
     grid-template-columns: 1fr;
